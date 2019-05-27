@@ -1,1 +1,1 @@
-## mac 설치 : https://junhobaik.github.io/mac-install-mysql/
+## 설치 for mac : https://devyurim.github.io/data%20base/mysql/2018/08/13/mysql-1.html
