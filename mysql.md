@@ -1,1 +1,1 @@
-## 설치 : https://dev.mysql.com/doc/mysql-getting-started/en/
+## mac 설치 : https://devyurim.github.io/data%20base/mysql/2018/08/13/mysql-1.html
